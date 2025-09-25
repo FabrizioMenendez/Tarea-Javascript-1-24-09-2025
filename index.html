@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehículos militares</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="#terrestres">Terrestres</a></li>
+            <li><a href="#aereos">Aéreos</a></li>
+            <li><a href="#maritimos">Marítimos</a></li>
+        </ul>
+    </nav>
+    <div class="presentacion">
+        <h1>Rincón Militar</h1>
+        <p>Explora la historia, tecnología y poderío de vehículos militares terrestres, aéreos y marítimos de las diferentes armadas del mundo.</p>
+    </div>
+</header>
+
+<main>
+    <div class="botonera">
+        <button onclick="toggleDarkMode()">Modo Oscuro</button>
+        <button onclick="agregarVehiculo()">Agregar Vehículo</button>
+        <button onclick="validarNumero()">Validar Número</button>
+    </div>
+
+    <p id="contador" class="contador">Total de vehículos: 3</p>
+
+    <section id="terrestres">
+        <article>
+            <img src="tanque.jpg" alt="Vehículo terrestre" width="250">
+            <h1>Tanque M1A4 ABRAMS</h1>
+            <p id="desc-tanque">Tanque de combate pesado M1A4 Abrams de las fuerzas armadas estadounidenses.</p>
+            <button onclick="toggleDescripcion('desc-tanque')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <section id="aereos">
+        <article>
+            <img src="avion.jpg" alt="Vehículo aéreo" width="250">
+            <h1>Grumman F-14 Tomcat</h1>
+            <p id="desc-avion">El F14 Tomcat es un caza pesado hipersónico biplaza con alas abatibles, con capacidad de combate aire/tierra, usado por las fuerzas armadas de los Estados Unidos.</p>
+            <button onclick="toggleDescripcion('desc-avion')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <section id="maritimos">
+        <article>
+            <img src="barco.jpg" alt="Vehículo marítimo" width="250">
+            <h1>USS Enterprise CVN-65</h1>
+            <p id="desc-barco">El USS Enterprise es un portaaviones nuclear de la Marina de los Estados Unidos.</p>
+            <button onclick="toggleDescripcion('desc-barco')">Mostrar/Ocultar</button>
+        </article>
+    </section>
+
+    <div id="extra"></div>
+</main>
+
+<footer>
+    <p>Angel Fabrizio Menendez Solorzano 0909-20-10024</p>
+</footer>
+</body>
+</html>
